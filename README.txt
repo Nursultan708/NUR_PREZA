@@ -1,7 +1,8 @@
-NUR PREZA 4.0 Blue Studio
-
-Windows: close Expo, extract archive, run INSTALL_4.bat. It updates D:\NUR_PREZA\NUR_PREZA_2\mobile and saves a backup of the previous source files. Internet is needed to install dependencies. Scan the new QR in Expo Go. For PC preview open studio.html in Chrome.
-
-New: 12 theme presets, 11 layouts, editable PPTX shapes and text, native gallery picker, local last-project autosave, drag text and photos, structured text import. For long text use the split button. Project JSON export is available for backup and multiple projects. The new autosave is separate from previous versions. PDF via print.
-
-The mobile build is still an Expo Go development project, not an independent signed iOS/Android app. Native gallery, persistence and PDF need device testing. The web editor does not need network services to assemble slides. No AI is bundled.
+NUR PREZA 5.3 Beta — iPhone PWA
+1. Создайте публичный репозиторий nur-preza на github.com.
+2. Загрузите все файлы из архива в корень репозитория.
+3. Settings → Pages → Deploy from a branch → main → / (root) → Save.
+4. Откройте опубликованную HTTPS-ссылку в Safari на iPhone.
+5. Поделиться → На экран «Домой» → Добавить.
+6. Запустите с иконки при включённом интернете, затем проверьте в авиарежиме.
+Проекты Expo Go автоматически не переносятся. Данные PWA хранятся локально и могут быть удалены системой или пользователем. PDF использует меню печати браузера.
