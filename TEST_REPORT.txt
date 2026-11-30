@@ -1,1 +1,4 @@
-Language button polish: 16 inline JavaScript blocks and service worker passed node --check. Visual and device testing not performed.
+Support Colors Update
+JavaScript syntax: 17 blocks passed.
+Service Worker syntax: passed.
+Runtime and device visual tests: not performed.
