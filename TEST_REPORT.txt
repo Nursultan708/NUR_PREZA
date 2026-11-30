@@ -1,0 +1,1 @@
+Language button polish: 16 inline JavaScript blocks and service worker passed node --check. Visual and device testing not performed.

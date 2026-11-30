@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "NUR PREZA",
+    "slug": "nur-preza",
+    "version": "5.3.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.nurpreza.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#081426"
+      }
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": [
+      "expo-sharing"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "2abd0185-abfc-4d5f-b77c-2b9201b458c1"
+      }
+    }
+  }
+}
