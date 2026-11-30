@@ -1,4 +1,1 @@
-Support Colors Update
-JavaScript syntax: 17 blocks passed.
-Service Worker syntax: passed.
-Runtime and device visual tests: not performed.
+JavaScript syntax: 16 scripts passed. Service worker syntax passed. Runtime/browser and iPhone tests not performed. Bank buttons copy details; direct app launch not verified.
