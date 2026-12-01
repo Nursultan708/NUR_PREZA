@@ -1,1 +1,3 @@
-JavaScript syntax: 16 scripts passed. Service worker syntax passed. Runtime/browser and iPhone tests not performed. Bank buttons copy details; direct app launch not verified.
+Localization update: expanded RU/EN/UZ dictionary, dynamic counters, guide prompts, sample previews, user project names protected, observer disconnected during translation. All 18 inline scripts and service worker pass node --check. Device/browser runtime not tested. Parser markers remain Russian intentionally.
+
+Launch Engine: 19 inline JS blocks and sw.js passed node --check. Browser navigation blocked by environment policy (ERR_BLOCKED_BY_ADMINISTRATOR); runtime, visual and audio tests on devices pending. Splash uses local canvas and shared Web Audio; reduced motion supported; no external assets. Startup sound requires trusted interaction if autoplay blocked.
