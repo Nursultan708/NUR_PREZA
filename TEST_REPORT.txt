@@ -1,3 +1,17 @@
-Localization update: expanded RU/EN/UZ dictionary, dynamic counters, guide prompts, sample previews, user project names protected, observer disconnected during translation. All 18 inline scripts and service worker pass node --check. Device/browser runtime not tested. Parser markers remain Russian intentionally.
+NUR PRESENTATION 7.0 Preview
+Проверка пробной сборки, 18 декабря 2026 г.
 
-Launch Engine: 19 inline JS blocks and sw.js passed node --check. Browser navigation blocked by environment policy (ERR_BLOCKED_BY_ADMINISTRATOR); runtime, visual and audio tests on devices pending. Splash uses local canvas and shared Web Audio; reduced motion supported; no external assets. Startup sound requires trusted interaction if autoplay blocked.
+Среда
+Chromium Linux, автоматические проверки в браузере, в том числе при ширине окна 393 пикселя. Проверялись сценарии новой функции, без проверки всех прежних разделов. На физических iPhone, Android и в приложении Microsoft PowerPoint эта сборка не проверялась.
+
+Интернет и изображения
+• По теме «Эстетика в философии» найдена статья «Эстетика». При тестировании получено восемь слайдов с восемью изображениями. Проверены структура XML в PPTX, наличие картинок и заметок с источниками, восстановление после отключения сети и перенос через JSON.
+• В редакторе проверены поиск Парфенона, вставка и смена фотографии. Проверены перенос фото на другую сторону, удаление, отмена и возврат к макету с фото.
+• При локальном открытии HTML на компьютере по теме «Фотосинтез» получили четыре слайда с иллюстрациями.
+• Дополнительно проверен разбор материалов по темам «Инфляция», «Amir Temur» и «Photosynthesis» на соответствующих языках. Проверена сборка из конспекта без сети и обработка готовой разметки слайдов.
+• Ответы Википедии и Wikimedia Commons меняются. В ходе тестов встречалась временная перегрузка поиска. Повторный запрос может дать другие иллюстрации или меньше фото.
+
+Пробная генерация
+• Qwen3-0.6B работала в выделенном потоке браузера. В тесте по теме «Солнце и Земля» модель написала текст двух содержательных слайдов. Сборка из восьми слайдов по эстетике проверялась в быстром режиме без нейросети.
+• Небольшая модель может писать неестественно и путать факты. Текст с новыми числами, некоторыми новыми именами или римскими цифрами отбрасывается. Проверка неполная и не заменяет вычитку.
+• Во временном профиле браузера не хватило квоты для кэширования модели. В обычном тестовом профиле повторный запуск использовал сохранённую модель. Полная работа ИИ без сети не гарантирована.
