@@ -1,4 +1,4 @@
-const PREFIX='topic-nur7:'+self.registration.scope+'#';const CACHE=PREFIX+'a1';
+const PREFIX='topic-nur7:'+self.registration.scope+'#';const CACHE=PREFIX+'p81beta3';
 const FILES=['./index.html','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(FILES.map(u=>new Request(u,{cache:'reload'})));await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k!==CACHE&&k.startsWith(PREFIX))await caches.delete(k);await self.clients.claim()})()));

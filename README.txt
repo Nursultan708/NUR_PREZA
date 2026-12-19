@@ -1,25 +1,3 @@
-NUR PRESENTATION 7.0 Preview
-Пробная версия для компьютера и GitHub Pages
-
-На компьютере распакуйте архив и откройте index.html в Chrome или Edge.
-Для установки на телефон разместите файлы из архива в отдельной папке тестового сайта GitHub Pages. Открывайте сайт через HTTPS. Сохраните версию 6.0, пока не проверите новую на своём устройстве.
-
-Как собрать презентацию
-1. На главной нажмите «По теме с фото». Укажите тему, язык материала и число слайдов.
-2. Нажмите «Найти материал» и выберите подходящую статью. Для собственного текста раскройте «Есть свой материал?». Поддерживается также готовая разметка СЛАЙД, МАКЕТ, ТЕКСТ.
-3. Проверьте содержание и изображения. Сменить поисковый запрос можно через «Заменить фото». Иногда лучше работает запрос на английском. Если нет подходящего изображения, остаётся текстовый макет.
-4. В редакторе можно скорректировать текст, поменять сторону фото, убрать его, выбрать обычное оформление или открыть источники. Экспорт в PowerPoint содержит изображения и сведения об источниках в заметках. При печати в PDF заметки не включаются. Перед распространением PDF добавьте указания авторов и лицензий из источников.
-5. Для переноса проекта с иллюстрациями сохраните файл JSON. В браузере фото хранятся отдельно в IndexedDB. Если очистить данные сайта, локальная копия может исчезнуть.
-
-Откуда берутся материалы
-Быстрый режим отбирает и группирует предложения исходного текста. Википедия получает тему и запросы на перевод ключевых слов. Wikimedia Commons получает поисковые слова для иллюстраций. Запросы выполняются с устройства без ключа и без сервера приложения. При отсутствии сети можно собрать презентацию из своего материала с отключёнными фото и ИИ. Приложение не проверяет достоверность каждого утверждения. Не используйте поиск для конфиденциальных сведений.
-
-Дополнительный режим «Написать текст с ИИ на устройстве» загружает Qwen3-0.6B и среду Transformers.js с Hugging Face и jsDelivr. На первую загрузку нужно примерно 650 МБ трафика и дополнительная оперативная память. Рекомендуется компьютер и Wi-Fi. Браузер может не сохранить модель в кэше. Обработка идёт на устройстве и может занять несколько минут. Если результат не прошёл базовую проверку, сохраняется фрагмент источника. Проверяйте смысл, имена и даты. Чтобы не ждать, нажмите «Показать, что уже готово».
-
-При собственной разметке число слайдов определяется текстом, до 20 слайдов. В обычном режиме число может быть уменьшено, когда в материале не хватает отдельных мыслей. Фото ищутся по разделам статьи и ключевым словам. Наличие иллюстраций и доступность внешних источников не гарантированы. Все тексты и фото перед показом стоит просмотреть.
-
-Справочные страницы
-https://www.mediawiki.org/wiki/API:Main_page
-https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia
-https://huggingface.co/onnx-community/Qwen3-0.6B-ONNX
-https://huggingface.co/docs/transformers.js/
+NUR PRESENTATION 8.1 Beta 3 — NUR Digital
+Open index.html on PC for local testing. PWA files must be hosted over HTTPS for service worker and OAuth. Do not deploy commercially yet. Existing storage key preserved. New Premium artwork replaces previous slots 10–29, so old projects using those styles will look different. Back up important projects first. Payments disabled. No ads.
+Backend: setup.sql is a migration for a NEW test Supabase project, not a script to rerun on an existing database. Configure project URL and public key in NUR_AUTH_CONFIG, never use service_role. Enable confirmed email, configure OTP email templates and SMTP, Google OAuth redirect and credentials, and provision owner UUID in SQL. Before enabling external auth verify Uzbek data law and legal drafts. MFA uses authenticator app. No server deployment performed. Do not publish draft terms as final. Local quota and client-side entitlement enforcement are bypassable; server quota, verified offline entitlement, sync and real payment remain future work. Account deletion removes account and access, not local projects. Test all RPCs with separate users before production.
